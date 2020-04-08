@@ -6,7 +6,6 @@ A few days later, Another problem arose. I noticed that sometimes I associate th
 well, that wouldn't be a problem if every now and then the example I'm used to is changed. that would be a real challenge. will I recognize the word then?
 
 > **Content**
-* [workflow](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--workflow)
-* [use cases](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Use-Cases)
-* [configurations](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Configuration)
-* [Known Issues](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:-Known-Issues)
+* [workflow](https://github.com/ShoroukAziz/multiple-examples-per-note/wiki/workflow)
+* [use cases](https://github.com/ShoroukAziz/multiple-examples-per-note/wiki/Use-Cases)
+* [Known Issues](https://github.com/ShoroukAziz/multiple-examples-per-note/wiki/Known-Issues)
