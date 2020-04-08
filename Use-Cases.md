@@ -1,4 +1,3 @@
-# Use Cases
 you can access each of them under the tools menu
 <p align="center">
   <img src="https://raw.githubusercontent.com/ShoroukAziz/Anki-French-Delights/master/screenshots/wiki/Picture7.png?token=AGOGZYQD26FRFE3PLRFZFIC6QOHB4" width="300px" >  
