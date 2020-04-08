@@ -10,5 +10,7 @@
 * 🟢[use cases](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Use-Cases)
 * ⚠️ [Known Issues](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:-Known-Issues)
 ***
+> [Compatability with French Delights]()
+***
 > 💻 **[Development](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/Development)**
 
